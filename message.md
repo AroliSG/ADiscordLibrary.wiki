@@ -2,28 +2,26 @@
 ## Type
 > Squirrel Table
 ## Table Parameters
-* channelId
-* guildId
-* id
-* createdTimestamp
-* type
-* system
-* content
-* authorId
-* pinned
-* tts
-* nonce
-* webhookId
-* groupActivityApplicationId
-* applicationId
-* activity
-* flags
-* reference
-* interaction
-* cleanContent
-* member
-* author
-* channel
-* [message.channel](https://github.com/AroliSG/ADiscordLibrary/wiki/message.channel)
-* [message.author](https://github.com/AroliSG/ADiscordLibrary/wiki/message.author)
-* [message.member](https://github.com/AroliSG/ADiscordLibrary/wiki/message.member)
+* channelId - string
+* guildId - string
+* id - string
+* createdTimestamp - date
+* type - string
+* system - boolean
+* content - string
+* authorId - string
+* pinned - boolean
+* tts - boolean
+* nonce - boolean
+* webhookId - string
+* groupActivityApplicationId - string
+* applicationId - string
+* activity - string
+* flags - number
+* reference - string
+* interaction - string
+* cleanContent - string
+* reply - function (content)
+* [channel](https://github.com/AroliSG/ADiscordLibrary/wiki/message.channel)
+* [author](https://github.com/AroliSG/ADiscordLibrary/wiki/message.author)
+* [member](https://github.com/AroliSG/ADiscordLibrary/wiki/message.member)
