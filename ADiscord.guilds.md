@@ -5,4 +5,5 @@
      * name
      * id
      * ownerId
-     * features
+     * icon
+     * features 
