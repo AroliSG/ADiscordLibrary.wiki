@@ -15,3 +15,18 @@ Welcome to the ADiscord wiki
 * [message.channel](https://github.com/AroliSG/ADiscordLibrary/wiki/message.channel) table
 * [message.author](https://github.com/AroliSG/ADiscordLibrary/wiki/message.author) table
 * [message.member](https://github.com/AroliSG/ADiscordLibrary/wiki/message.member) table
+
+### [Message Listener](https://github.com/AroliSG/ADiscordLibrary/wiki/message) & [ADiscord.user](https://github.com/AroliSG/ADiscordLibrary/wiki/ADiscord.user) shared functions
+* .reply message to the last message sent 
+* .send message to discord
+* .[messageEmbed]() send an embed to discord
+ > Usage 
+1. message
+  * .reply (content)
+2. message.channel
+  * .send (content)
+  * .messageEmbed (table)
+3. ADiscord
+  * .send (content, channelId)
+  * .messageEmbed (table, channelId)
+  * .reply (content, channelId, messageId)
