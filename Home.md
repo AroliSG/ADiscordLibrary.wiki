@@ -21,12 +21,12 @@ Welcome to the ADiscord wiki
 * .send message to discord
 * .[messageEmbed]() send an embed to discord
  > Usage 
-1. message
+#### message
   * .reply (content)
-2. message.channel
+##### message.channel
   * .send (content)
   * .messageEmbed (table)
-3. ADiscord
+#### ADiscord
   * .send (content, channelId)
   * .messageEmbed (table, channelId)
   * .reply (content, channelId, messageId)
