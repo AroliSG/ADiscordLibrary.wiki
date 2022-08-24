@@ -4,5 +4,5 @@
 ## Array Table Parameters
      * name
      * id
-     * topic
-     * nsfw
+     * ownerId
+     * features
