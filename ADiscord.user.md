@@ -2,17 +2,17 @@
 ## Type
 > Squirrel Table
 ## Table Parameters
-   * id
-   * bot
-   * system
-   * flags
-   * username
-   * discriminator
-   * avatar
-   * banner
-   * accentColor
-   * verified
-   * mfaEnabled
-   * send
-   * messageEmbed
-   * reply
+   * id - string
+   * bot - boolean
+   * system - boolean
+   * flags - number
+   * username - string
+   * discriminator - number
+   * avatar - string
+   * banner - string/null
+   * accentColor - string/null
+   * verified - boolean
+   * mfaEnabled - boolean
+   * send - function (content, channelId)
+   * messageEmbed - function (embedTable, channelId)
+   * reply - function (content, channelId, messageId)
