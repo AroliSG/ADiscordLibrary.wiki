@@ -19,7 +19,7 @@ Welcome to the ADiscord wiki
 ### [Message Listener](https://github.com/AroliSG/ADiscordLibrary/wiki/message) & [ADiscord.user](https://github.com/AroliSG/ADiscordLibrary/wiki/ADiscord.user) shared functions
 * .reply message to the last message sent 
 * .send message to discord
-* .[messageEmbed]() send an embed to discord
+* .[messageEmbed](https://github.com/AroliSG/ADiscordLibrary/blob/main/ADiscord/events/messages.nut) send an embed to discord
  > Usage 
 #### message
   * .reply (content)
