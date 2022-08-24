@@ -1,3 +1,0 @@
-```
-   ADiscord is a class
-```
