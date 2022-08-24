@@ -2,7 +2,7 @@
 ## Type
 > Squirrel Array
 ## Array Table Parameters
-     * name
-     * id
-     * topic
-     * nsfw
+     * name - string
+     * id - string
+     * topic - string
+     * nsfw - boolean
