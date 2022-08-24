@@ -4,10 +4,10 @@ Welcome to the ADiscord wiki
 > variables that you can use every where at script once ADiscord is ready to do so
 * [ADiscord.user]() table          
 * [ADiscord.application]() table           
-* [ADiscord.guilds]() table          
-* [ADiscord.channels]() table         
-* [ADiscord.emojis]() table
-* [ADiscord.roles]() table
+* [ADiscord.guilds]() array
+* [ADiscord.channels]() array
+* [ADiscord.emojis]() array
+* [ADiscord.roles]() array
 * [ADiscord.isReady]() callback function
 
 ### [Message Listener]()
