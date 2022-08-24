@@ -2,8 +2,8 @@
 ## Type
 > Squirrel Array
 ## Array Table Parameters
-     * name     
-     * id
-     * animated
-     * author
-     * createdAt
+     * name - string    
+     * id - string
+     * animated - boolean
+     * author - string
+     * createdAt - date
