@@ -10,7 +10,7 @@
 * communicationDisabledUntilTimestamp
 * displayAvatarURL
 * premiumSinceTimestamp
-* avatarURL":null,
+* avatarURL
 * roles
 * avatar
 * pending
