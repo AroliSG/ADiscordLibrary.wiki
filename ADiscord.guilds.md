@@ -2,8 +2,8 @@
 ## Type
 > Squirrel Array
 ## Array Table Parameters
-     * name
-     * id
-     * ownerId
-     * icon
-     * features 
+     * name - string
+     * id - string
+     * ownerId - string
+     * icon - string
+     * features - array
