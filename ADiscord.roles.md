@@ -2,6 +2,6 @@
 ## Type
 > Squirrel Array
 ## Array Table Parameters
-     * name
-     * id
-     * isBotRol
+     * name - string
+     * id - string
+     * isBotRol - boolean
