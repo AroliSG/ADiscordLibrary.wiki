@@ -16,3 +16,6 @@
    * send - function (content, channelId)
    * messageEmbed - function (embedTable, channelId)
    * reply - function (content, channelId, messageId)
+   * setActivity - function (content)
+   * setAFK - function (content)
+   * setStatus - function (content)
