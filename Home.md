@@ -10,7 +10,7 @@ Welcome to the ADiscord wiki
 * [ADiscord.roles]() table
 * [ADiscord.isReady]() callback function
 
-### [Message Listener]
+### [Message Listener]()
 > tables that can be use only inside message|command Listener/events
 * [message.channel]() table
 * [message.author]() table
