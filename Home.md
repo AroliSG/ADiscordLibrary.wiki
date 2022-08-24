@@ -27,6 +27,6 @@ Welcome to the ADiscord wiki
   * .send (content)
   * .messageEmbed (table)
 #### ADiscord
-  * .send (content, channelId)
-  * .messageEmbed (table, channelId)
-  * .reply (content, channelId, messageId)
+  * .user.send (content, channelId)
+  * .user.messageEmbed (table, channelId)
+  * .user.reply (content, channelId, messageId)
