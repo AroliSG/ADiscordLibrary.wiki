@@ -2,16 +2,16 @@
 ## Type
 > Squirrel Table
 ## Table Parameters
-   * id
-   * name: null
-   *  description
-   * icon
-   * tags
-   * installParams
-   * customInstallURL
-   * flags
-   * cover
-   * rpcOrigins
-   * botRequireCodeGrant
-   * botPublic
-   * owner
+   * id - string
+   * name - string
+   * description - string
+   * icon - string
+   * tags - array
+   * installParams - string
+   * customInstallURL - string
+   * flags - number
+   * cover - string
+   * rpcOrigins - array
+   * botRequireCodeGrant - boolean
+   * botPublic - boolean
+   * owner - string
