@@ -24,3 +24,6 @@
 * member
 * author
 * channel
+* [message.channel](https://github.com/AroliSG/ADiscordLibrary/wiki/message.channel)
+* [message.author](https://github.com/AroliSG/ADiscordLibrary/wiki/message.author)
+* [message.member](https://github.com/AroliSG/ADiscordLibrary/wiki/message.member)
