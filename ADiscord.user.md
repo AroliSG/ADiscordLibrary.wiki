@@ -13,3 +13,6 @@
    * accentColor
    * verified
    * mfaEnabled
+   * send
+   * messageEmbed
+   * reply
